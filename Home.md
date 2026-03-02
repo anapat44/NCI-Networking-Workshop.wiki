@@ -7,13 +7,13 @@ In this hands-on lab, you'll dive into a series of hands-on labs designed to hel
 
 ## Agenda
 * [Network Configuration (Non-VPC)](https://github.com/anapat44/NCI-Networking-Workshop/wiki/1.-Network-Configuration-(Non%E2%80%90VPC))
-* [Network Configuration (VPC)](https://github.com/anapat44/NKP-Workshop/wiki/2.-Infrastructure-Management)
-* [Load Balance on VPC](https://github.com/anapat44/NKP-Workshop/wiki/3.-Authentication-&-Federation)
-* [Flow Micro segmentation](https://github.com/anapat44/NKP-Workshop/wiki/4.-K8S-Cluster-Deployment)
-* [Basic Security Policies](https://github.com/anapat44/NKP-Workshop/wiki/5.-User,-Group-and-Access-Control)
-* [Application Security Policies](https://github.com/anapat44/NKP-Workshop/wiki/6.-Onboard-Application-Catalog)
-* [Clone the Policy](https://github.com/anapat44/NKP-Workshop/wiki/7.-Application-Deployment)
-* [Verify the Policy](https://github.com/anapat44/NKP-Workshop/wiki/8.-Logging%E2%80%90Monitoring%E2%80%90Observe)
+* [Network Configuration (VPC)](https://github.com/anapat44/NCI-Networking-Workshop/wiki/2.-Network-Configuration-(VPC))
+* [Load Balance on VPC](https://github.com/anapat44/NCI-Networking-Workshop/wiki/3.-Load-Balancer-on-VPC)
+* [Flow Micro segmentation](https://github.com/anapat44/NCI-Networking-Workshop/wiki/4.-Flow-Micro-segmentation)
+* [Basic Security Policies](https://github.com/anapat44/NCI-Networking-Workshop/wiki/5.-Basic-Security-Policies)
+* [Application Security Policies](https://github.com/anapat44/NCI-Networking-Workshop/wiki/6.-Application-Security-Policies)
+* [Clone the Policy](https://github.com/anapat44/NCI-Networking-Workshop/wiki/7.-Clone-the-Policy)
+* [Verify the Policy](https://github.com/anapat44/NCI-Networking-Workshop/wiki/8.-Verify-the-Policy)
 
 
 ***
