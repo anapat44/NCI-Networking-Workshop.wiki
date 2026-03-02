@@ -6,7 +6,7 @@ In this hands-on lab, you'll dive into a series of hands-on labs designed to hel
 * Flow Network Security (FNS) - FNS provides security using microsegmentation with a distributed firewall for VMs on the Nutanix hypervisor, AHV. FNS combines centralized management through Prism Central with distributed enforcement across all nodes. It delivers application-centric policy management using a logical grouping called Categories, rich visualization, and automation with APIs and NCM Self-Service.
 
 ## Agenda
-* [Network Configuration (Non-VPC)](https://github.com/anapat44/NKP-Workshop/wiki/1.-NKP-Management-Cluster-with-Airgap)
+* [Network Configuration (Non-VPC)](https://github.com/anapat44/NCI-Networking-Workshop/wiki/1.-Network-Configuration-(Non%E2%80%90VPC))
 * [Network Configuration (VPC)](https://github.com/anapat44/NKP-Workshop/wiki/2.-Infrastructure-Management)
 * [Load Balance on VPC](https://github.com/anapat44/NKP-Workshop/wiki/3.-Authentication-&-Federation)
 * [Flow Micro segmentation](https://github.com/anapat44/NKP-Workshop/wiki/4.-K8S-Cluster-Deployment)
@@ -25,4 +25,4 @@ For more information about accessing the environment via VDI, VPN or sharing dat
 https://anapat44.github.io/nutanix-workshop/
 
 ***
-[Next](https://github.com/anapat44/NKP-Workshop/wiki/1.-NKP-Management-Cluster-with-Airgap)
+[Next](https://github.com/anapat44/NCI-Networking-Workshop/wiki/1.-Network-Configuration-(Non%E2%80%90VPC))
